@@ -504,7 +504,10 @@ from .dw import (
     DWArticleIE,
 )
 from .ebaumsworld import EbaumsWorldIE
-from .ebay import EbayIE
+from .ebay import (
+    EbayIE,
+    EbayLiveIE,
+)
 from .egghead import (
     EggheadCourseIE,
     EggheadLessonIE,
@@ -1846,6 +1849,7 @@ from .streamable import StreamableIE
 from .streamcz import StreamCZIE
 from .streetvoice import StreetVoiceIE
 from .stripchat import StripchatIE
+from .studyflix import StudyflixIE
 from .stv import STVPlayerIE
 from .subsplash import (
     SubsplashIE,
